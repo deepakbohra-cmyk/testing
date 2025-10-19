@@ -1,0 +1,358 @@
+export const consultants = [
+  {
+    name: "Dr. Emily Carter",
+    role: "Clinical",
+    experience: "12 Years",
+    avatar: "/avatar-emily.png",
+  },
+  {
+    name: "Dr. Liam O'Sullivan",
+    role: "Counselling",
+    experience: "10 Years",
+    avatar: "/avatar-liam.png",
+  },
+  {
+    name: "Dr. James Thompson",
+    role: "Neuropsychology",
+    experience: "10 Years",
+    avatar: "/avatar-james.png",
+  },
+  {
+    name: "Dr. Aoife Murphy",
+    role: "Addiction Psychiatry",
+    experience: "08 Years",
+    avatar: "/avatar-aoife.png",
+  },
+  {
+    name: "Dr. Sarah Mitchell",
+    role: "Addiction Psychiatry",
+    experience: "08 Years",
+    avatar: "/avatar-sarah.png",
+  },
+];
+
+export const treatments = [
+  "ADHD & Autism Assessment",
+  "Child & Adolescent ADHD",
+  "TMS & MeRT Therapy",
+  "Mental Health Assessment",
+  "Medico / Legal  }} Reports for Court",
+  "Ketamine Therapy",
+  "Sports Performance",
+  "DARE & RACE Applications",
+  "Migraine & Chronic Pain",
+];
+
+export const locations = [
+  {
+    city: "DUBLIN",
+    phone: "(01) 965 3294",
+    email: "info@neuromedclinic.com",
+    address: "15 A Northbrook Road Ranelagh D06 CH04, Dublin",
+  },
+  {
+    city: "GALWAY",
+    phone: "(01) 965 3294",
+    email: "neuromedclinic@protonmail.com",
+    address: "Unit 17 Sandyford Business Centre Bohermore",
+  },
+  {
+    city: "EDMONTON",
+    phone: "001 (587) 860 1880",
+    email: "claire@neuromedclinic.com",
+    address: "2532 Ellwood Drive SW Edmonton, AB. T6X0A9",
+  },
+];
+
+export const appointments = [
+  {
+    ID: "APPT-001",
+    DATE: "2025-10-08",
+    "ATTENDING DOCTOR": "Dr. Mehta",
+    "VISIT TYPE": "Consultation",
+    DURATION: "30 mins",
+    STATUS: "Completed",
+    TESTS: "Blood Test",
+  },
+  {
+    ID: "APPT-002",
+    DATE: "2025-10-09",
+    "ATTENDING DOCTOR": "Dr. Sharma",
+    "VISIT TYPE": "Follow-up",
+    DURATION: "20 mins",
+    STATUS: "Pending",
+    TESTS: "X-Ray",
+  },
+  {
+    ID: "APPT-003",
+    DATE: "2025-10-10",
+    "ATTENDING DOCTOR": "Dr. Gupta",
+    "VISIT TYPE": "Consultation",
+    DURATION: "40 mins",
+    STATUS: "Completed",
+    TESTS: "MRI",
+  },
+  {
+    ID: "APPT-004",
+    DATE: "2025-10-11",
+    "ATTENDING DOCTOR": "Dr. Verma",
+    "VISIT TYPE": "Check-up",
+    DURATION: "15 mins",
+    STATUS: "Cancelled",
+    TESTS: "-",
+  },
+  {
+    ID: "APPT-005",
+    DATE: "2025-10-12",
+    "ATTENDING DOCTOR": "Dr. Singh",
+    "VISIT TYPE": "Consultation",
+    DURATION: "25 mins",
+    STATUS: "Pending",
+    TESTS: "Ultrasound",
+  },
+  {
+    ID: "APPT-006",
+    DATE: "2025-10-13",
+    "ATTENDING DOCTOR": "Dr. Rao",
+    "VISIT TYPE": "Follow-up",
+    DURATION: "30 mins",
+    STATUS: "Completed",
+    TESTS: "Blood Test",
+  },
+  {
+    ID: "APPT-007",
+    DATE: "2025-10-14",
+    "ATTENDING DOCTOR": "Dr. Kapoor",
+    "VISIT TYPE": "Consultation",
+    DURATION: "20 mins",
+    STATUS: "Pending",
+    TESTS: "ECG",
+  },
+  {
+    ID: "APPT-008",
+    DATE: "2025-10-15",
+    "ATTENDING DOCTOR": "Dr. Malhotra",
+    "VISIT TYPE": "Check-up",
+    DURATION: "15 mins",
+    STATUS: "Completed",
+    TESTS: "-",
+  },
+  {
+    ID: "APPT-009",
+    DATE: "2025-10-16",
+    "ATTENDING DOCTOR": "Dr. Iyer",
+    "VISIT TYPE": "Consultation",
+    DURATION: "30 mins",
+    STATUS: "Pending",
+    TESTS: "X-Ray",
+  },
+  {
+    ID: "APPT-010",
+    DATE: "2025-10-17",
+    "ATTENDING DOCTOR": "Dr. Nair",
+    "VISIT TYPE": "Follow-up",
+    DURATION: "20 mins",
+    STATUS: "Completed",
+    TESTS: "Blood Test",
+  },
+];
+
+export const doctorsList = [
+  {
+    id: 1,
+    name: 'Dr. Marcus Delgado',
+    email: 'marcus.delgado@neuromed.cl.com',
+    qualifications: 'MD, BSC, MSC, PGODT, MMSCI, UKANN(ADHD) MRCPsych',
+    role: 'Consultant General Adult Psychiatrist and Medical Director',
+    imageUrl: 'https://via.placeholder.com/150/007AFF/FFFFFF?text=Dr1',
+
+    appointment_type: ['General Consultation', 'Follow-up'],
+
+    time_slots: [
+      { date: '2025-10-12', time: '09:00 AM' },
+      { date: '2025-10-12', time: '10:30 AM' },
+      { date: '2025-10-13', time: '11:15 AM' },
+      { date: '2025-10-13', time: '09:45 AM' },
+      { date: '2025-10-14', time: '12:00 PM' },
+    ],
+  },
+  {
+    id: 2,
+    name: 'Dr. Alicia Turner',
+    email: 'alicia.turner@neuromed.cl.com',
+    qualifications: 'MBBS, MD (Neurology)',
+    role: 'Senior Neurologist',
+    imageUrl: 'https://via.placeholder.com/150/FF6B6B/FFFFFF?text=Dr2',
+
+    appointment_type: ['Neuro Consultation', 'MRI Review'],
+    time_slots: [
+      { date: '2025-10-12', time: '09:30 AM' },
+      { date: '2025-10-13', time: '11:00 AM' },
+      { date: '2025-10-13', time: '02:00 PM' },
+      { date: '2025-10-14', time: '04:00 PM' },
+    ],
+  },
+  {
+    id: 3,
+    name: 'Dr. Kevin Patel',
+    email: 'kevin.patel@neuromed.cl.com',
+    qualifications: 'MD, DM (Psychiatry)',
+    role: 'Consultant Psychiatrist',
+    imageUrl: 'https://via.placeholder.com/150/FFA500/FFFFFF?text=Dr3',
+
+    appointment_type: ['Therapy Session', 'General Consultation'],
+    time_slots: [
+      { date: '2025-10-12', time: '09:15 AM' },
+      { date: '2025-10-12', time: '10:00 AM' },
+      { date: '2025-10-13', time: '01:30 PM' },
+    ],
+  },
+  {
+    id: 4,
+    name: 'Dr. Sophia Lee',
+    email: 'sophia.lee@neuromed.cl.com',
+    qualifications: 'MBBS, MS (Neurosurgery)',
+    role: 'Neurosurgeon',
+    imageUrl: 'https://via.placeholder.com/150/32CD32/FFFFFF?text=Dr4',
+
+    appointment_type: ['Surgery Consultation', 'Post-Op Follow-up'],
+    time_slots: [
+      { date: '2025-10-13', time: '09:00 AM' },
+      { date: '2025-10-14', time: '10:15 AM' },
+      { date: '2025-10-15', time: '03:45 PM' },
+    ],
+  },
+  {
+    id: 5,
+    name: 'Dr. Arjun Mehta',
+    email: 'arjun.mehta@neuromed.cl.com',
+    qualifications: 'MBBS, MD (Internal Medicine)',
+    role: 'Consultant Physician',
+    imageUrl: 'https://via.placeholder.com/150/1E90FF/FFFFFF?text=Dr5',
+
+    appointment_type: ['General Consultation', 'Health Check-up'],
+    time_slots: [
+      { date: '2025-10-12', time: '08:45 AM' },
+      { date: '2025-10-13', time: '09:30 AM' },
+      { date: '2025-10-14', time: '10:00 AM' },
+    ],
+  },
+  {
+    id: 6,
+    name: 'Dr. Emma Brown',
+    email: 'emma.brown@neuromed.cl.com',
+    qualifications: 'PhD, Clinical Psychology',
+    role: 'Clinical Psychologist',
+    imageUrl: 'https://via.placeholder.com/150/9370DB/FFFFFF?text=Dr6',
+
+    appointment_type: ['Therapy Session', 'Assessment'],
+    time_slots: [
+      { date: '2025-10-12', time: '09:00 AM' },
+      { date: '2025-10-13', time: '12:00 PM' },
+      { date: '2025-10-14', time: '02:30 PM' },
+    ],
+  },
+  {
+    id: 7,
+    name: 'Dr. Rahul Sharma',
+    email: 'rahul.sharma@neuromed.cl.com',
+    qualifications: 'MBBS, DNB (Neurology)',
+    role: 'Consultant Neurologist',
+    imageUrl: 'https://via.placeholder.com/150/DC143C/FFFFFF?text=Dr7',
+
+    appointment_type: ['Neuro Consultation', 'EEG Test'],
+    time_slots: [
+      { date: '2025-10-13', time: '09:00 AM' },
+      { date: '2025-10-13', time: '11:00 AM' },
+      { date: '2025-10-14', time: '04:15 PM' },
+    ],
+  },
+  {
+    id: 8,
+    name: 'Dr. Olivia Carter',
+    email: 'olivia.carter@neuromed.cl.com',
+    qualifications: 'MD, Pediatrics (Neurodevelopment)',
+    role: 'Child Neuro Specialist',
+    imageUrl: 'https://via.placeholder.com/150/FFD700/FFFFFF?text=Dr8',
+
+    appointment_type: ['Child Consultation', 'Follow-up'],
+    time_slots: [
+      { date: '2025-10-12', time: '09:30 AM' },
+      { date: '2025-10-13', time: '10:45 AM' },
+      { date: '2025-10-14', time: '01:00 PM' },
+    ],
+  },
+];
+
+export const prescriptions = [
+  {
+    ID: "P-001",
+    DATE: "2025-10-08",
+    "PRESCRIBED BY": "Dr. Mehta",
+    "NUMBER OF MEDICINES": "02",
+    "PRESCRIPTION DURATION (DAYS)": "07 Days",
+  },
+  {
+    ID: "P-002",
+    DATE: "2025-10-08",
+    "PRESCRIBED BY": "Dr. Mehta",
+    "NUMBER OF MEDICINES": "02",
+    "PRESCRIPTION DURATION (DAYS)": '07 Days',
+  },
+  {
+    ID: "P-003",
+    DATE: "2025-10-08",
+    "PRESCRIBED BY": "Dr. Mehta",
+    "NUMBER OF MEDICINES": "02",
+    "PRESCRIPTION DURATION (DAYS)": '07 Days',
+  },
+  {
+    ID: "P-004",
+    DATE: "2025-10-08",
+    "PRESCRIBED BY": "Dr. Mehta",
+    "NUMBER OF MEDICINES": "02",
+    "PRESCRIPTION DURATION (DAYS)": '07 Days',
+  },
+  {
+    ID: "P-005",
+    DATE: "2025-10-08",
+    "PRESCRIBED BY": "Dr. Mehta",
+    "NUMBER OF MEDICINES": "02",
+    "PRESCRIPTION DURATION (DAYS)": '07 Days',
+  },
+  {
+    ID: "P-006",
+    DATE: "2025-10-08",
+    "PRESCRIBED BY": "Dr. Mehta",
+    "NUMBER OF MEDICINES": "02",
+    "PRESCRIPTION DURATION (DAYS)": '07 Days',
+  },
+  {
+    ID: "P-007",
+    DATE: "2025-10-08",
+    "PRESCRIBED BY": "Dr. Mehta",
+    "NUMBER OF MEDICINES": "02",
+    "PRESCRIPTION DURATION (DAYS)": '07 Days',
+  },
+  {
+    ID: "P-008",
+    DATE: "2025-10-08",
+    "PRESCRIBED BY": "Dr. Mehta",
+    "NUMBER OF MEDICINES": "02",
+    "PRESCRIPTION DURATION (DAYS)": '07 Days',
+  },
+  {
+    ID: "P-009",
+    DATE: "2025-10-08",
+    "PRESCRIBED BY": "Dr. Mehta",
+    "NUMBER OF MEDICINES": "02",
+    "PRESCRIPTION DURATION (DAYS)": '07 Days',
+  },
+  {
+    ID: "P-010",
+    DATE: "2025-10-08",
+    "PRESCRIBED BY": "Dr. Mehta",
+    "NUMBER OF MEDICINES": "02",
+    "PRESCRIPTION DURATION (DAYS)": '07 Days',
+  },
+]
